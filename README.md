@@ -6,6 +6,14 @@ people can actually use: a rental-appraisal SaaS running in production, agents
 that learn to play, robots simulated before they are built, and automation that
 quietly runs in my own life.
 
+## Experience
+
+- **AI Consultant Intern, IT Help Desk** — Banco Popular Dominicano, Technology area
+  (Sep–Dec 2026). 400-hour professional internship: IT support requests handled
+  through BMC Helix, and finding where AI and automation can speed up case resolution.
+- **Bilingual customer support** — Concentrix (Nespresso account) and
+  Teleperformance: chat and voice, KPI-driven queues, escalations.
+
 ## Main product
 
 | Project | What it is | Tech |
@@ -25,6 +33,7 @@ Around it: [real-estate-ai-platform](https://github.com/Criscarr26/real-estate-a
 
 | Project | What it is | Tech |
 |---|---|---|
+| [asistente-estudio](https://github.com/Criscarr26/asistente-estudio) | **Final degree project (TIA-800):** turns class recordings and course documents into something you can search and ask — every answer cites the exact minute or page, and nothing leaves your computer | Python, faster-whisper, RAG, Streamlit |
 | [smart-top-down](https://github.com/Criscarr26/smart-top-down) | Top-down game whose enemy is a neural network trained with genetic algorithms — plus a lab where the fitness function is editable while a real episode draws itself, sensors and all | Godot 4, GDScript |
 | [transcriptor-local](https://github.com/Criscarr26/transcriptor-local) | Transcribes a two-hour recording to text **without the file ever leaving the browser** — Whisper running locally, no per-minute fees | transformers.js, Whisper |
 | [federated-fraud-detection](https://github.com/Criscarr26/federated-fraud-detection) | Fraud detection with federated learning and differential privacy | PyTorch, Flower |
