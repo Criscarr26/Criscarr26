@@ -36,7 +36,7 @@ Around it: [real-estate-ai-platform](https://github.com/Criscarr26/real-estate-a
 | [asistente-estudio](https://github.com/Criscarr26/asistente-estudio) | **Final degree project (TIA-800):** turns class recordings and course documents into something you can search and ask — every answer cites the exact minute or page, and nothing leaves your computer | Python, faster-whisper, RAG, Streamlit |
 | [smart-top-down](https://github.com/Criscarr26/smart-top-down) | Top-down game whose enemy is a neural network trained with genetic algorithms — plus a lab where the fitness function is editable while a real episode draws itself, sensors and all | Godot 4, GDScript |
 | [transcriptor-local](https://github.com/Criscarr26/transcriptor-local) | Transcribes a two-hour recording to text **without the file ever leaving the browser** — Whisper running locally, no per-minute fees | transformers.js, Whisper |
-| [federated-fraud-detection](https://github.com/Criscarr26/federated-fraud-detection) | Fraud detection with federated learning and differential privacy | PyTorch, Flower |
+| [federated-fraud-detection](https://github.com/Criscarr26/federated-fraud-detection) | Fraud detection trained across several simulated banks without sharing their data, with robust aggregation and experiments with clipping and noise | PyTorch, Flower |
 | [wastewater-clustering-santiago](https://github.com/Criscarr26/wastewater-clustering-santiago) | K-Means vs. DBSCAN on 2018-2026 public data from Santiago's treatment plants: operating profiles and months to review | scikit-learn, pandas |
 | [computer-vision-lab](https://github.com/Criscarr26/computer-vision-lab) | Filters, edge detection, contours and scene recognition | OpenCV |
 
